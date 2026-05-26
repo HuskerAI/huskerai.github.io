@@ -1,0 +1,39 @@
+title: HuskerAI
+description: "Advancing AI literacy, one Husker at a time."
+url: "https://huskerai.github.io"
+baseurl: ""
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+
+# Allow future-dated content so upcoming events render
+future: true
+
+# Collections for events
+collections:
+  events:
+    output: true
+    sort_by: date
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "events"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# Build settings
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
+plugins:
+  - jekyll-seo-tag
