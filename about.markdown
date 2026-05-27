@@ -23,11 +23,15 @@ permalink: /about/
   </div>
 </div>
 
-<div class="about-links">
-  <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="about-link">
+<div class="about-links" style="justify-content: center;">
+  <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="about-link about-link--stacked">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Join our Discord
+    <img src="{{ '/assets/img/huskerai-discord.png' | relative_url }}" alt="HuskerAI Discord QR" style="width: 192px; height: 192px;">
   </a>
+</div>
+
+<div class="about-links" style="justify-content: center;">
   <a href="https://unl.campuslabs.com/engage/organization/huskerai" target="_blank" rel="noopener noreferrer" class="about-link">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
     Visit us on NvolveU
