@@ -36,7 +36,7 @@ show_title: false
       <div class="event-info">
         <h3>{{ event.title }}</h3>
         <p>{{ event.description | default: event.excerpt | strip_html | truncate: 120 }}</p>
-        {% if event.location %}<p class="event-location">&#128205; {{ event.location }}</p>{% endif %}
+        <p class="event-meta-line">{% if event.time %}<span class="event-time">&#128336; {{ event.time }}</span>{% endif %}{% if event.location %}<span class="event-location">&#128205; {{ event.location }}</span>{% endif %}</p>
       </div>
     </a>
     {% endfor %}

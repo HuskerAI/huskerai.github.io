@@ -4,22 +4,22 @@ title: About
 permalink: /about/
 ---
 
-<p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2rem;">
-  HuskerAI is a student organization at the University of Nebraska&ndash;Lincoln dedicated to advancing AI literacy across all disciplines. Whether you're a computer science major or a business student curious about AI tools, you're welcome here.
+<p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2.5rem;">
+  HuskerAI is a registered student organization at the University of Nebraska&ndash;Lincoln freely open to all students. Whether you're a CS major or studying business, art, or agriculture&mdash;if you're curious about AI, want to discuss the technology and its implications more, share in ideas, or just hang out, you're welcome here!
 </p>
 
 <div class="about-cards">
   <div class="about-card">
-    <h3>What We Do</h3>
-    <p>We host workshops, talks, and collaborative sessions focused on practical AI skills. From prompt engineering to building ML models, we cover a wide spectrum of topics accessible to all skill levels.</p>
-  </div>
-  <div class="about-card">
     <h3>Who We Are</h3>
-    <p>A diverse community of students passionate about understanding and leveraging artificial intelligence. We believe AI literacy is essential for every field and career path.</p>
+    <p>A growing community of students from every discipline united by curiosity about artificial intelligence. We welcome all experience levels, from first-time coders to ML researchers, because we believe AI awareness matters for every career path.</p>
   </div>
   <div class="about-card">
-    <h3>Our Values</h3>
-    <p>Collaboration over competition. We emphasize learning together, sharing knowledge openly, and developing a realistic understanding of AI's capabilities and ethical implications.</p>
+    <h3>What We Do</h3>
+    <p>Hands-on workshops, guest speakers, ethics discussions, collaborative projects, and more. We cover everything from prompt engineering and AI tools to building models and understanding the research that drives the field forward.</p>
+  </div>
+  <div class="about-card">
+    <h3>Why It Matters</h3>
+    <p>AI is reshaping industries. Our goal is to work together to develop practical skills, think critically about AI's implications, and build connections that will enable the next generation of Huskers and Nebraskans to become leaders in AI.</p>
   </div>
 </div>
 
@@ -30,6 +30,35 @@ permalink: /about/
   </a>
   <a href="https://unl.campuslabs.com/engage/organization/huskerai" target="_blank" rel="noopener noreferrer" class="about-link">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-    UNL Engage Page
+    Visit us on NvolveU
   </a>
+</div>
+
+<h2 class="page-title" style="margin-top: 4rem;">Officers</h2>
+
+<p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 2rem;">
+  Meet the current leadership team for HuskerAI.
+</p>
+
+<div class="officers-grid">
+  <div class="officer-card">
+    <div class="officer-card__avatar">&#9733;</div>
+    <h3>Jacob Dimmit</h3>
+    <p class="officer-role">President</p>
+  </div>
+  <div class="officer-card">
+    <div class="officer-card__avatar">&#9733;</div>
+    <h3>TBD</h3>
+    <p class="officer-role">Vice President</p>
+  </div>
+  <div class="officer-card">
+    <div class="officer-card__avatar">&#9733;</div>
+    <h3>TBD</h3>
+    <p class="officer-role">Treasurer</p>
+  </div>
+  <div class="officer-card">
+    <div class="officer-card__avatar">&#9733;</div>
+    <h3>TBD</h3>
+    <p class="officer-role">Secretary</p>
+  </div>
 </div>

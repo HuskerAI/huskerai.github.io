@@ -1,11 +1,14 @@
 <header class="site-header">
   <div class="header-inner">
-    <a href="{{ '/' | relative_url }}" class="site-logo">
-      <div class="logo-mark" aria-hidden="true">
-        {% include logo-h.html %}
-      </div>
-      <span class="site-name">HuskerAI</span>
-    </a>
+    <div class="header-left">
+      <a href="{{ '/' | relative_url }}" class="site-logo">
+        <div class="logo-mark" aria-hidden="true">
+          {% include logo-h.html %}
+        </div>
+        <span class="site-name">HuskerAI</span>
+      </a>
+      <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="header-discord">Join Discord</a>
+    </div>
     <nav class="site-nav" aria-label="Main navigation">
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
         <span class="nav-toggle__bar"></span>
@@ -15,9 +18,7 @@
       <ul id="nav-menu" class="nav-menu">
         <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
         <li><a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}class="active"{% endif %}>About</a></li>
-        <li><a href="{{ '/officers/' | relative_url }}" {% if page.url == '/officers/' %}class="active"{% endif %}>Officers</a></li>
         <li><a href="{{ '/events/' | relative_url }}" {% if page.url == '/events/' %}class="active"{% endif %}>Events</a></li>
-        <li><a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="nav-discord">Discord</a></li>
       </ul>
     </nav>
   </div>

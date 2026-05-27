@@ -5,7 +5,7 @@ show_title: false
 body_class: page-home
 ---
 
-<section class="hero">
+<section class="hero hero--compact">
   <div class="hero__canvas" aria-hidden="true">
     <canvas id="node-canvas"></canvas>
   </div>
@@ -15,47 +15,33 @@ body_class: page-home
     </div>
     <h1 class="hero__title">Husker<span class="accent">AI</span></h1>
     <p class="hero__subtitle">University of Nebraska&ndash;Lincoln</p>
-    <p class="hero__tagline">Advancing AI literacy, one Husker at a time.</p>
-    <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="hero__cta">
-      Join the Community
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-    </a>
+    <p class="hero__tagline">A student group for sharing and learning about AI</p>
   </div>
 </section>
 
-<section class="features">
+<section class="home-actions">
   <div class="container">
-    <div class="feature-card">
-      <div class="feature-card__icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
-      </div>
-      <h3>Our Purpose</h3>
-      <p>Advance understanding and practical applications of artificial intelligence through education, hands-on learning, and collaborative exploration of AI's transformative potential across disciplines.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-card__icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
-      </div>
-      <h3>Vision &amp; Mission</h3>
-      <p>Cultivate a community of AI-literate students who can harness artificial intelligence as a tool for innovation, problem-solving, and positive societal impact while understanding its ethical implications.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-card__icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      </div>
-      <h3>Guiding Principle</h3>
-      <p>Emphasize collaboration and learning to grow together by sharing knowledge, supporting each other's projects, and building connections across the AI ecosystem.</p>
-    </div>
-  </div>
-</section>
-
-<section class="cta-section">
-  <div class="container">
-    <div class="cta-banner">
-      <h2>Ready to shape the future of AI at Nebraska?</h2>
-      <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="cta-banner__btn">
-        Get Involved
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    <h2 class="home-actions__heading"><span class="arrow arrow--left">&darr;</span> Get Involved <span class="arrow arrow--right">&darr;</span></h2>
+    <div class="action-cards">
+      <a href="{{ '/events/' | relative_url }}" class="action-card">
+        <div class="action-card__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h2>View Upcoming Events</h2>
+        <p>See what's next &mdash; workshops, talks, and more.</p>
+        <span class="action-card__arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
+      </a>
+      <a href="https://go.unl.edu/huskerai-discord" target="_blank" rel="noopener noreferrer" class="action-card action-card--discord">
+        <div class="action-card__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h2>Join Our Discord</h2>
+        <p>Connect with the community, get announcements, and ask questions.</p>
+        <span class="action-card__arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
       </a>
     </div>
   </div>
