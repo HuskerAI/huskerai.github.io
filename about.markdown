@@ -67,7 +67,7 @@ permalink: /about/
   </div>
     <div class="officer-card">
     <div class="officer-card__avatar">&#x1F393;</div>
-    <h3><a href="https://raikes.unl.edu/person/seth-polsley/">Dr. Seth Polsley</a></h3>
+    <h3><a href="https://raikes.unl.edu/person/seth-polsley/" style="text-decoration:none">Dr. Seth Polsley</a></h3>
     <p class="officer-role">Academic Advisor</p>
   </div>
 </div>
