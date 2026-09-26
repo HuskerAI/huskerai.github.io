@@ -46,28 +46,32 @@ permalink: /about/
 
 <div class="officers-grid">
   <div class="officer-card">
-    <div class="officer-card__avatar">&#9733;</div>
+    <img class="officer-card__avatar" src="{{ '/assets/img/officers/dimmit.jpeg' | relative_url }}" alt="AI-generated portrait of Jacob Dimmit" width="128" height="128" loading="lazy">
     <h3>Jacob Dimmit</h3>
     <p class="officer-role">President</p>
   </div>
   <div class="officer-card">
-    <div class="officer-card__avatar">&#9733;</div>
-    <h3>TBD</h3>
+    <img class="officer-card__avatar" src="{{ '/assets/img/officers/khattak.jpeg' | relative_url }}" alt="AI-generated portrait of Adam Khattak" width="128" height="128" loading="lazy">
+    <h3>Adam Khattak</h3>
     <p class="officer-role">Vice President</p>
   </div>
   <div class="officer-card">
-    <div class="officer-card__avatar">&#9733;</div>
-    <h3>TBD</h3>
+    <img class="officer-card__avatar" src="{{ '/assets/img/officers/prakapchuk.jpeg' | relative_url }}" alt="AI-generated portrait of Timofei Prakapchuk" width="128" height="128" loading="lazy">
+    <h3>Timofei Prakapchuk</h3>
     <p class="officer-role">Treasurer</p>
   </div>
   <div class="officer-card">
-    <div class="officer-card__avatar">&#9733;</div>
-    <h3>TBD</h3>
+    <img class="officer-card__avatar" src="{{ '/assets/img/officers/pondicherry.jpeg' | relative_url }}" alt="AI-generated portrait of Krithik Pondicherry" width="128" height="128" loading="lazy">
+    <h3>Krithik Pondicherry</h3>
     <p class="officer-role">Secretary</p>
   </div>
-    <div class="officer-card">
-    <div class="officer-card__avatar">&#x1F393;</div>
+  <div class="officer-card">
+    <img class="officer-card__avatar" src="{{ '/assets/img/officers/polsley.jpeg' | relative_url }}" alt="AI-generated portrait of Dr. Seth Polsley" width="128" height="128" loading="lazy">
     <h3><a href="https://raikes.unl.edu/person/seth-polsley/" style="text-decoration:none">Dr. Seth Polsley</a></h3>
     <p class="officer-role">Academic Advisor</p>
   </div>
 </div>
+
+<p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 2rem;">
+  <small>(These are of course AI images, but if you come to a meeting, you'll meet the <i>real</i> people!)</small>
+</p>

@@ -631,17 +631,14 @@ a:hover { color: var(--scarlet); }
 }
 
 .officer-card__avatar {
-  width: 80px;
-  height: 80px;
+  width: 128px;
+  height: 128px;
   border-radius: 50%;
   background: rgba(208, 0, 0, 0.1);
   border: 2px solid var(--border-subtle);
   margin: 0 auto 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2rem;
-  color: var(--scarlet-light);
+  display: block;
+  object-fit: cover;
 }
 
 .officer-card h3 {
