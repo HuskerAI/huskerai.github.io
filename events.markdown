@@ -36,7 +36,7 @@ show_title: false
       <div class="event-info">
         <h3>{{ event.title }}</h3>
         <p>{{ event.description | default: event.excerpt | strip_html | truncate: 120 }}</p>
-        <p class="event-meta-line">{% if event.time %}<span class="event-time">&#128336; {{ event.time }}</span>{% endif %}{% if event.location %}<span class="event-location">&#128205; {{ event.location }}</span>{% endif %}</p>
+        <p class="event-meta-line">{% if event.time %}<span class="event-time">&#128336; {{ event.time }}</span>{% endif %}{% if event.location %}<span class="event-location">&#128205; {{ event.location }}</span>{% endif %}{% if event.flyer %}<span class="event-flyer-tag">Flyer</span>{% endif %}</p>
       </div>
     </a>
     {% endfor %}
@@ -57,7 +57,7 @@ show_title: false
         {{ event.date | date: "%b %-d, %Y" }}
       </div>
       <div class="event-info">
-        <h3>{{ event.title }}</h3>
+        <h3>{{ event.title }}{% if event.flyer %} <span class="event-flyer-tag">Flyer</span>{% endif %}</h3>
         <p>{{ event.description | default: event.excerpt | strip_html | truncate: 80 }}</p>
       </div>
     </a>

@@ -1,6 +1,6 @@
 ---
 title: "Makerspace Workshop"
-date: 2024-11-21
+date: 2025-11-21
 time: "3:30 PM"
 location: "Kiewit Hall A253"
 description: "A hands-on workshop exploring AI tools in the makerspace."

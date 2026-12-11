@@ -30,10 +30,14 @@ title: "Event Title"
 date: YYYY-MM-DD
 location: "Room/Building"
 description: "Short description for the listing page."
+flyer: "/assets/flyers/YYYY-MM-DD-event-slug.png"   # optional
+flyer_alt: "Event Title flyer"                      # optional
 ---
 
 Full event content in markdown here...
 ```
+
+If an event has a flyer, drop it in `assets/flyers/` (named `YYYY-MM-DD-event-slug.ext` to match the event) and set `flyer` in the front matter. It's shown at the bottom of the event's page, and the events listing shows a small "Flyer" tag (no image is loaded on the listing).
 
 Events with **future dates** appear under "Upcoming Events" and those with **past dates** appear under "Past Events" — automatically.
 
@@ -53,6 +57,7 @@ _events/           – Event markdown files (collection)
 assets/css/        – Stylesheets
 assets/js/         – JavaScript (animated nodes)
 assets/img/        – Images
+assets/flyers/     – Event flyers (referenced via `flyer` front matter)
 index.markdown     – Home page
 about.markdown     – About page
 officers.markdown  – Officers page

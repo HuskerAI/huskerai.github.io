@@ -1,6 +1,6 @@
 ---
 title: "The Thinking Game Movie Screening"
-date: 2024-12-05
+date: 2025-12-05
 time: "3:30 PM"
 location: "Kiewit Hall A253"
 description: "A screening of The Thinking Game, a documentary about Google's development of DeepMind."

@@ -1,6 +1,6 @@
 ---
 title: "HuskerAI Kickoff"
-date: 2024-10-24
+date: 2025-10-24
 time: "3:00 PM"
 location: "Kiewit Hall A211"
 description: "The official launch of HuskerAI as a registered student organization at UNL."
