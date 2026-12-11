@@ -6,9 +6,9 @@ location: "Kiewit Hall A549"
 description: "Hands-on workshop in the AI Makerspace training a LoRA adapter so a local Stable Diffusion model can generate our own custom objects."
 ---
 
-A hands-on workshop using the AI Makerspace to train our own model adapter. We used a LoRA (Low-Rank Adaptation) to fine-tune a local Stable Diffusion model so it could generate images containing custom objects from our own photos.
+Join us for a hands-on workshop using the AI Makerspace to train our own model adapter. We'll use a LoRA (Low-Rank Adaptation) to fine-tune a local Stable Diffusion model so it can generate images containing custom objects from your own photos.
 
-## What We Covered
+## What We'll Cover
 
 - An overview of LoRAs and how adapters fine-tune large models efficiently
 - The basics of image generation with Stable Diffusion

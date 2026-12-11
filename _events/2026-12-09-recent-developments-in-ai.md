@@ -8,9 +8,9 @@ flyer: "/assets/flyers/2026-12-09-recent-developments-in-ai.png"
 flyer_alt: "Recent Developments in Artificial Intelligence flyer"
 ---
 
-A conversation about the rapid developments in AI over the past six months, open to everyone — all majors and interest levels welcome. Free pizza provided.
+Come learn and talk about the rapid developments in AI over the past six months. Open to everyone — all majors and interest levels welcome. Free pizza provided.
 
-This event was part of the UNL School of Computing's **Computing Week**, where each SoC student organization hosted an event during dead week to share about their group.
+This event is part of the UNL School of Computing's **Computing Week**, where each SoC student organization hosts an event during dead week to share about their group.
 
 ## Topics
 

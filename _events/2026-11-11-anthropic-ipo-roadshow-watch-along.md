@@ -6,10 +6,10 @@ location: "Kiewit Hall A251"
 description: "Watching Anthropic's IPO roadshow video together, followed by a discussion on AI company IPOs and the state of the industry."
 ---
 
-We watched Anthropic's IPO roadshow video together to see the case the company made to future investors, then opened the floor for discussion.
+Join us to watch Anthropic's IPO roadshow video together and see the case the company is making to future investors, followed by an open discussion.
 
 ## Discussion Topics
 
-- The pitch Anthropic made to investors
+- The pitch Anthropic is making to investors
 - AI company IPOs and what they signal
 - The current state of the AI industry

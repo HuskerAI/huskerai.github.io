@@ -6,7 +6,7 @@ location: "Kauffman Academic Residential Center (KAUF) 110"
 description: "Hands-on workshop using open-weight models, Oh My Pi, and MCP servers to design 3D parts from prompts."
 ---
 
-A hands-on workshop on using open-weight models for CAD work — designing 3D parts directly from prompts.
+Join us for a hands-on workshop on using open-weight models for CAD work — designing 3D parts directly from prompts.
 
 ## Tools
 
@@ -16,4 +16,4 @@ A hands-on workshop on using open-weight models for CAD work — designing 3D pa
 
 ## Running the Models
 
-Models could be run locally or through the **National Research Platform (NRP)**, the resource the AI Makerspace runs on. Once you're in the AI Makerspace domain, NRP provides a range of open-weight models for free, all available through OMP-compatible APIs.
+Models can be run locally or through the **National Research Platform (NRP)**, the resource the AI Makerspace runs on. Once you're in the AI Makerspace domain, NRP provides a range of open-weight models for free, all available through OMP-compatible APIs.
